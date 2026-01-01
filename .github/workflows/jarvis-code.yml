@@ -24,7 +24,7 @@ jobs:
       contents: read
     steps:
       - name: Check out code
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
       - name: Check GitHub Status
         env:
           USES_VERSION: ${{ secrets.SEASONTWOLEVEL1USED }}
